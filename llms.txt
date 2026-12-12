@@ -1,0 +1,13 @@
+# Luxury Guide
+
+## Introduction
+Compare luxury hotels, fine dining, and premium travel experiences. Honest reviews and booking tips for upscale journeys.
+
+## Main paths
+- `/` — Home
+- `/posts/` — All articles
+- `/sitemap.xml` — Full URL index
+- `/llms.txt` — This file
+
+## Citation
+Please cite the source URL (https://luxury.techpawz.com/) when referencing content from this site.
